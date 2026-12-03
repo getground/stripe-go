@@ -90,7 +90,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: stripe/openapi/actions/notify-release@master
+      - uses: stripe/openapi/actions/notify-release@dc302491a4716964da54d1b05101b12be044a004 # master as of 2026-12-02
         if: always()
         with:
           bot_token: ${{ secrets.SLACK_BOT_TOKEN }}
