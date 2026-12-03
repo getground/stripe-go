@@ -18,4 +18,4 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: stripe/hark/actions/checks@master
+      - uses: stripe/hark/actions/checks@60099e71e5054822289fd9a07f634a1c59dd7c4d # master as of 2026-12-02
